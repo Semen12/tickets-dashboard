@@ -2,6 +2,7 @@ import { LuChevronDown } from 'react-icons/lu';
 // Проверь импорты под v3
 import { NavLink, NavLink as RouterLink, useLocation } from 'react-router-dom';
 
+import { LogOutIcon, UserIcon } from '@/shared';
 import {
   Avatar,
   Badge,
@@ -15,8 +16,6 @@ import {
   Portal,
   Text,
 } from '@chakra-ui/react';
-
-import {LogOutIcon} from '@/shared';
 
 export const Header = () => {
   const location = useLocation();
@@ -42,7 +41,7 @@ export const Header = () => {
         <Flex gap="24px" alignItems="center" display={{ base: 'none', md: 'flex' }}>
           {/* -------------------- NAV ITEM -------------------- */}
           <Link
-            as={NavLink}          
+            as={NavLink}
             to="/tickets"
             fontFamily={'var(--font-family)'}
             fontWeight={400}
@@ -152,33 +151,33 @@ export const Header = () => {
             </Menu.Trigger>
 
             {/* В мобильном меню показываем ВСЕ ссылки */}
-            <Portal>
-              <Menu.Content>
-                <Menu.Item asChild value="tickets" fontSize="18px">
-                  <RouterLink to="/tickets" >Заявки</RouterLink>
-                </Menu.Item>
-                <Menu.Item asChild value="reports" fontSize="18px">
-                  <RouterLink to="/reports">Отчёты</RouterLink>
-                </Menu.Item>
-                <Box  px={2} fontSize="18px">
-                  <Text >
-                    Справочники
-                  </Text>
-                </Box>
+            <Portal  >
+              <Menu.Positioner>
+                <Menu.Content width={'100%'}>
+                  <Menu.Item asChild value="tickets" fontSize="18px">
+                    <RouterLink to="/tickets">Заявки</RouterLink>
+                  </Menu.Item>
+                  <Menu.Item asChild value="reports" fontSize="18px">
+                    <RouterLink to="/reports">Отчёты</RouterLink>
+                  </Menu.Item>
+                  <Box px={2} fontSize="18px">
+                    <Text>Справочники</Text>
+                  </Box>
 
-                {/* Показываем подпункты сразу */}
-                <MenuItem value="pharmacies" asChild px={4} fontSize={16}>
-                  <RouterLink to="/dictionary/pharmacies">Аптеки</RouterLink>
-                </MenuItem>
+                  {/* Показываем подпункты сразу */}
+                  <MenuItem value="pharmacies" asChild px={4} fontSize={16}>
+                    <RouterLink to="/dictionary/pharmacies">Аптеки</RouterLink>
+                  </MenuItem>
 
-                <MenuItem value="categories" asChild px={4} fontSize={16}>
-                  <RouterLink to="/dictionary/categories">Категории</RouterLink>
-                </MenuItem>
+                  <MenuItem value="categories" asChild px={4} fontSize={16}>
+                    <RouterLink to="/dictionary/categories">Категории</RouterLink>
+                  </MenuItem>
 
-                <MenuItem value="logout" color="red.500" fontSize="18px" mt={5}>
-                  <LogOutIcon /> Выйти
-                </MenuItem>
-              </Menu.Content>
+                  <MenuItem value="logout" color="red.500" fontSize="18px" mt={5}>
+                    <LogOutIcon /> Выйти
+                  </MenuItem>
+                </Menu.Content>
+              </Menu.Positioner>
             </Portal>
           </Menu.Root>
         </Flex>
@@ -188,7 +187,7 @@ export const Header = () => {
           <Flex position="relative">
             <Avatar.Root>
               <Avatar.Fallback name="Segun Adebayo" />
-              <Avatar.Image src="https://bit.ly/sage-adebayo" />
+              <Avatar.Image src={UserIcon}></Avatar.Image>
             </Avatar.Root>
             <Badge
               position="absolute"

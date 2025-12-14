@@ -7,7 +7,9 @@ import path from 'path'
 export default defineConfig({
   plugins: [react(),svgr({
     include: '**/*.svg',
-      
+      svgrOptions: {
+        icon: true,
+      },
     }),],
   resolve: {
     alias: {

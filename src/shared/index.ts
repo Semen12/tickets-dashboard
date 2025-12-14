@@ -7,3 +7,8 @@ export {default as PriorityCritical} from './assets/PriorityCritical.svg';
 export {default as PriorityMedium} from './assets/PriorityMedium.svg';
 export {default as PriorityHigh} from './assets/PriorityHigh.svg';
 export {default as PriorityLow} from './assets/PriorityLow.svg';
+export {default as PdfIcon} from './assets/PdfIcon.svg';
+export {default as UserIcon} from './assets/UserIcon.png';
+export {default as ImageIcon} from './assets/ImageIcon.svg';
+export {default as IconPDF} from './assets/IconPDF.svg';
+export {default as LuHelpCircle} from './assets/LuHelpCircleIcon.svg'

@@ -15,22 +15,24 @@ export interface TicketBase {
   category: TicketCategory;
   title: string;
   priority: TicketPriority;
+  userId?: string;
+  description?: string;
 }
 
 //для создания заявки
 export interface CreateTicketPayload extends TicketBase {
-  description: string;
+
   isWarrantyCase?: boolean;
   files?: File[];
 }
 
 //для получения заявки
-export interface Ticket extends TicketBase {
+export interface Ticket extends TicketBase,CreateTicketPayload {
   id: string;
   number: string;
   createdAt: string;
   status: TicketStatus;
   specialist?: string;
-  reaction?: TicketMetric; 
+  reaction?: TicketMetric;
   decision?: TicketMetric;
 }

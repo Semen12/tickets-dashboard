@@ -1,6 +1,8 @@
 import { TicketCategory, TicketPriority, TicketStatus } from "../model/constants";
 import type { Ticket } from "../model/types";
 
+export const CURRENT_USER_ID = 'user-123';
+
 export const MOCK_TICKETS: Ticket[] = [
   {
     id: '1',
