@@ -1,5 +1,5 @@
 import { AcuteIcon, DoneIcon, ErrorIcon } from '@/shared';
-import { HStack, Icon, Text } from '@chakra-ui/react';
+import { HStack, Text } from '@chakra-ui/react';
 
 import type { TicketMetric } from '../../model/types';
 
