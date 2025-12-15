@@ -7,8 +7,8 @@ export const MOCK_TICKETS: Ticket[] = [
   {
     id: '1',
     number: 'КС-0002',
-    pharmacy: { id: '065', name: 'Геленджик Островского 7' },
-    createdAt: '20.07.2025 12:35:45',
+    pharmacy: { id: '065', address: 'Геленджик, Островского 7' },
+    createdAt: '20.07.2025, 12:35:45',
     priority: TicketPriority.HIGH,
     title: 'Поломка кассы',
     category: TicketCategory.SALES_REGISTERS,
@@ -20,8 +20,8 @@ export const MOCK_TICKETS: Ticket[] = [
   {
     id: '2',
     number: 'ХЛ-0002',
-    pharmacy: { id: '150', name: 'Кореновск Красная 108' },
-    createdAt: '20.07.2025 12:35:45',
+    pharmacy: { id: '150',  address: 'Кореновск, Красная 108' },
+    createdAt: '20.07.2025, 12:35:45',
     priority: TicketPriority.MEDIUM,
     title: 'Холодильник сильно гудит',
     category: TicketCategory.CHILLERS,
@@ -33,8 +33,8 @@ export const MOCK_TICKETS: Ticket[] = [
   {
     id: '3',
     number: 'КН-0002',
-    pharmacy: { id: '045', name: 'Тимашевск Интернац 3Б' },
-    createdAt: '20.07.2025 12:35:45',
+    pharmacy: { id: '045',  address: 'Тимашевск, Интернац 3Б' },
+    createdAt: '20.07.2025, 12:35:45',
     priority: TicketPriority.LOW,
     title: 'Конденсат на внутреннем блоке',
     category: TicketCategory.AIR_CONDITIONERS,
@@ -46,8 +46,8 @@ export const MOCK_TICKETS: Ticket[] = [
   {
     id: '4',
     number: 'ИЗ-0002',
-    pharmacy: { id: '164', name: 'РнД Сельмаш 92' },
-    createdAt: '20.07.2025 12:35:45',
+    pharmacy: { id: '164',  address: 'РнД, Сельмаш 92' },
+    createdAt: '20.07.2025, 12:35:45',
    
     priority: TicketPriority.CRITICAL, 
     title: 'Нужно поверить гигрометр',
@@ -60,8 +60,8 @@ export const MOCK_TICKETS: Ticket[] = [
   {
     id: '5',
     number: 'ПО-0002',
-    pharmacy: { id: '190', name: 'Геленджик Душистая 24' },
-    createdAt: '20.07.2025 12:35:45',
+    pharmacy: { id: '190', address: 'Геленджик, Душистая 24' },
+    createdAt: '20.07.2025, 12:35:45',
     priority: TicketPriority.HIGH,
     title: 'Заметили крыс у входа',
     category: TicketCategory.PREMISES,
@@ -73,8 +73,8 @@ export const MOCK_TICKETS: Ticket[] = [
   {
     id: '6',
     number: 'ИТ-0002',
-    pharmacy: { id: '267', name: 'Анапа Парковая 67к2' },
-    createdAt: '20.07.2025 12:35:45',
+    pharmacy: { id: '267',  address: 'Анапа, Парковая 67к2' },
+    createdAt: '20.07.2025, 12:35:45',
     priority: TicketPriority.HIGH,
     title: 'Нужен новый компьютер',
     category: TicketCategory.IT,
@@ -86,8 +86,8 @@ export const MOCK_TICKETS: Ticket[] = [
   {
     id: '7',
     number: 'СА-0002',
-    pharmacy: { id: '150', name: 'Кореновск Красная 108' },
-    createdAt: '20.07.2025 12:35:45',
+    pharmacy: { id: '150',  address: 'Кореновск, Красная 108' },
+    createdAt: '20.07.2025, 12:35:45',
     priority: TicketPriority.MEDIUM,
     title: 'Унитаз перестал смывать',
     category: TicketCategory.PLUMBING,

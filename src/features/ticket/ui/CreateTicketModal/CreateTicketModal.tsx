@@ -171,7 +171,7 @@ export const CreateTicketModal = ({ isOpen, onClose, onSuccess }: CreateTicketMo
 
       pharmacy: {
         id: pharmacyId,
-        name: pharmacyObj?.label || 'Неизвестная аптека',
+        address: pharmacyObj?.label || 'Неизвестная аптека',
       },
 
       // Инициализируем метрики

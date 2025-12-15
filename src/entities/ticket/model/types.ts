@@ -10,7 +10,7 @@ export interface TicketMetric {
 export interface TicketBase {
   pharmacy: {
     id: string;
-    name: string;
+    address: string;
   };
   category: TicketCategory;
   title: string;

@@ -62,7 +62,7 @@ export const TicketTable = ({ dataTable }: TicketTableProps) => {
                   <Badge bg="#f1f1f1" css={badgeStyle} ml={2}>
                     {ticket.pharmacy.id}
                   </Badge>{' '}
-                  {ticket.pharmacy.name}
+                  {ticket.pharmacy.address}
                 </Table.Cell>
                 <Table.Cell css={cellStyle}>
                   {ticket.createdAt.split(' ')[0]}
