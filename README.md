@@ -1,73 +1,59 @@
-# React + TypeScript + Vite
+# 🎫 Ticket Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Современное адаптивное веб-приложение для управления заявками (тикетами). Реализовано с использованием **React**, **TypeScript** и **Chakra UI**.
 
-Currently, two official plugins are available:
+Проект демонстрирует навыки работы со сложными формами, адаптивной версткой (Table vs Cards) и продвинутой обработкой данных на клиенте.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Особенности
 
-## React Compiler
+### 📱 Адаптивный интерфейс (Desktop & Mobile)
+* **Desktop:** Полнофункциональная таблица данных с заголовками и строками.
+* **Mobile:** Лента карточек (Feed), сгруппированная по датам (Сегодня / Вчера / Месяц), реализованная через кастомную логику группировки.
+* **Responsive Modal:** Модальное окно создания заявки адаптируется под размер экрана (Full screen на мобильных, Popup на десктопе).
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+### 🛠 Функциональность
+* **Создание заявки:**
+    * Сложная форма с валидацией (`react-hook-form`).
+    * Загрузка файлов с Drag & Drop (`react-dropzone`).
+    * Превью загруженных изображений и возможность их удаления.
+* **Фильтрация и Поиск:**
+    * Глобальный поиск по номеру или теме заявки.
+    * Табы для быстрого переключения контекста (Все / Мои / По статусам).
+* **Обработка данных:**
+    * Сортировка заявок по дате создания.
+    * Умная группировка данных с использованием `Day.js` для мобильного вида.
 
-## Expanding the ESLint configuration
+## 🚀 Технологический стек
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* **Core:** React 19, Vite 7, TypeScript 5
+* **UI Framework:** Chakra UI (v3)
+* **Forms:** React Hook Form
+* **Date Management:** Day.js (с поддержкой русской локализации и плагинов)
+* **Icons:** React Icons (Lucide)
+* **Utilities:** React Dropzone
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📦 Установка и запуск
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+1.  **Клонируйте репозиторий:**
+    ```bash
+    git clone [https://github.com/Semen12/ticket-system.git](https://github.com/Semen12/ticket-system.git)
+    ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+2.  **Установите зависимости:**
+    ```bash
+    npm install
+    # или
+    yarn install
+    ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+3.  **Запустите проект в режиме разработки:**
+    ```bash
+    npm run dev
+    ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+4.  Откройте [http://localhost:5173](http://localhost:5173) в браузере.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📂 Структура проекта
+
+Проект организован по принципу Feature-Sliced Design
+

@@ -37,9 +37,9 @@ export const Header = () => {
         alignItems="center"
         justifyContent="space-between"
       >
-        {/* LEFT NAV */}
+       
         <Flex gap="24px" alignItems="center" display={{ base: 'none', md: 'flex' }}>
-          {/* -------------------- NAV ITEM -------------------- */}
+          {/* пункты меню*/}
           <Link
             as={NavLink}
             to="/tickets"
@@ -72,7 +72,7 @@ export const Header = () => {
             Отчёты
           </Link>
 
-          {/* -------------------- MENU -------------------- */}
+          {/* подменю справочник */}
           <Menu.Root>
             <Menu.Trigger asChild>
               <Link
@@ -103,7 +103,7 @@ export const Header = () => {
               <Menu.Positioner>
                 <Menu.Content>
                   <MenuItem value="pharmacies" asChild>
-                    {/* Используем обычный Link, так как подсветка внутри списка не критична */}
+                    
                     <Link as={NavLink} to="/dictionary/pharmacies">
                       Аптеки
                     </Link>
@@ -120,8 +120,7 @@ export const Header = () => {
           </Menu.Root>
         </Flex>
 
-        {/* 2. MOBILE NAV (Виден на мобильных 'base: flex', скрыт на 'md: none') */}
-        {/* Это реализует вид как на скриншоте image_28dcbd.png */}
+        {/* MOBILE NAV (Виден на мобильных 'base: flex', скрыт на 'md: none') */}
         <Flex display={{ base: 'flex', md: 'none' }} alignItems="center">
           <Menu.Root>
             <Menu.Trigger asChild>
@@ -150,7 +149,7 @@ export const Header = () => {
               </Button>
             </Menu.Trigger>
 
-            {/* В мобильном меню показываем ВСЕ ссылки */}
+            {/* В мобильном меню показываем все ссылки */}
             <Portal  >
               <Menu.Positioner>
                 <Menu.Content width={'100%'}>
