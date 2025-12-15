@@ -5,6 +5,7 @@ import { NotFoundPage, TicketsPage } from '@/pages';
 import { MainLayout } from './layouts/MainLayout';
 import { Provider } from './provoders';
 
+//подключение провайдера чакры и роутинга
 export function App() {
   return (
     <Provider defaultTheme='light'>

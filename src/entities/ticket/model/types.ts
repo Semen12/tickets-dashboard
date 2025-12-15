@@ -1,3 +1,4 @@
+// Общие типы, описывающие сущность заявки и полезные нагрузки для мокового api
 import type { TicketCategory, TicketPriority, TicketStatus } from './constants';
 
 export type MetricStatus = 'running' | 'ok' | 'expired';
@@ -21,13 +22,12 @@ export interface TicketBase {
 
 //для создания заявки
 export interface CreateTicketPayload extends TicketBase {
-
   isWarrantyCase?: boolean;
   files?: File[];
 }
 
 //для получения заявки
-export interface Ticket extends TicketBase,CreateTicketPayload {
+export interface Ticket extends TicketBase, CreateTicketPayload {
   id: string;
   number: string;
   createdAt: string;

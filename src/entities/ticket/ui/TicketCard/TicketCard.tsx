@@ -11,6 +11,7 @@ interface TicketCardProps {
   onClick?: () => void; // На случай, если нужно будет кликать по карточке
 }
 
+//компонент для отображения заявки на мобильном устройстве (лента карточек)
 export const TicketCard = ({ ticket, onClick }: TicketCardProps) => {
   return (
     <Box

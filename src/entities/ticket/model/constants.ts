@@ -26,7 +26,7 @@ export enum TicketCategory {
 }
 
 
-// таблица
+// словарь для отображения статуса заявки в таблице
 export const STATUS_CONFIG: Partial<Record<TicketStatus, { label: string; color: string }>> = {
   [TicketStatus.NEW]: { label: 'Новая', color: '#f0cdfa' },
   [TicketStatus.IN_PROGRESS]: { label: 'В работе', color: '#ffebb3' },
@@ -35,6 +35,7 @@ export const STATUS_CONFIG: Partial<Record<TicketStatus, { label: string; color:
    
 };
 
+// заголовки таблицы
 export const TABLE_HEADERS = [
   { id: 'number', label: 'Номер' },
   { id: 'pharmacy', label: 'Аптека' },

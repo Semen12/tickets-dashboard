@@ -1,9 +1,9 @@
 import { TicketCategory, TicketPriority, TicketStatus } from "../model/constants";
 import type { Ticket } from "../model/types";
+//моковые данные для заявок
+export const CURRENT_USER_ID = 'user-123'; //ID текущего пользователя
 
-export const CURRENT_USER_ID = 'user-123';
-
-export const MOCK_TICKETS: Ticket[] = [
+export const MOCK_TICKETS: Ticket[] = [ //массив заявок
   {
     id: '1',
     number: 'КС-0002',
@@ -14,7 +14,7 @@ export const MOCK_TICKETS: Ticket[] = [
     category: TicketCategory.SALES_REGISTERS,
     status: TicketStatus.NEW,
   
-    reaction: { time: '02:48', status: 'running' }, // Часики
+    reaction: { time: '02:48', status: 'running' }, 
 
   },
   {

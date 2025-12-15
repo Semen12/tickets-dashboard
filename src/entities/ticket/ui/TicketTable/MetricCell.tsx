@@ -3,13 +3,14 @@ import { HStack, Icon, Text } from '@chakra-ui/react';
 
 import type { TicketMetric } from '../../model/types';
 
+//компонент для отображения времени и статуса заявки в таблице
 export const MetricCell = ({ metric }: { metric?: TicketMetric }) => {
-  if (!metric) return <Text color="gray.400">—</Text>;
+  if (!metric) return <Text color="gray.400">—</Text>; //если заявка не имеет времени и статуса, то отображаем тире
 
-  let icon = null;
+  let icon = null; //иконка
   
 
-  let color = 'gray.500';
+  let color = 'gray.500'; 
 
   // Логика выбора иконки и цвета
   if (metric.status === 'ok') {

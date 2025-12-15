@@ -1,5 +1,6 @@
 import type { SystemStyleObject } from "@chakra-ui/react";
 
+//стили для заголовка таблицы
  export  const headerStyle:SystemStyleObject = {
     fontFamily: 'var(--font-family)',
     fontWeight: 400,
@@ -11,6 +12,7 @@ import type { SystemStyleObject } from "@chakra-ui/react";
     whiteSpace: 'nowrap',
   };
 
+//стили для ячейки таблицы
  export const cellStyle:SystemStyleObject = {
     fontFamily: 'var(--font-family)',
     fontWeight: 400,
@@ -19,6 +21,7 @@ import type { SystemStyleObject } from "@chakra-ui/react";
     color: '#1c1c1c',
   };
 
+//стили для бейджа таблицы
   export const badgeStyle:SystemStyleObject = {
     borderRadius: '4px',
     paddingBottom: '0px',

@@ -3,12 +3,14 @@ import { LuFile, LuFileText } from 'react-icons/lu';
 // Для показа фото
 import { IconPDF } from '@/shared';
 import { Box, Icon, Image } from '@chakra-ui/react';
+import type React from 'react';
 
 interface FilePreviewProps {
   file: File;
   size?: 'sm' | 'lg'; // 'sm' - 24px, 'lg' - 60x40px
 }
 
+// мини компонент котрый возращает разметку в виде конки файла 
 export const FilePreviewIcon = ({ file, size = 'sm' }: FilePreviewProps) => {
   
   const isLarge = size === 'lg';
@@ -32,7 +34,8 @@ export const FilePreviewIcon = ({ file, size = 'sm' }: FilePreviewProps) => {
   }
 
   // Общий стиль для документов (PDF, Word и др.)
-  const renderDocIcon = (icon: React.ElementType, colorProps: any) => (
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const renderDocIcon = (icon: React.ElementType | string, colorProps:any) => (
     <Box
       w={boxWidth}
       h={boxHeight}

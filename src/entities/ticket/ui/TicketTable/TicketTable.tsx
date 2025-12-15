@@ -12,6 +12,7 @@ import { LuServerOff } from 'react-icons/lu';
 interface TicketTableProps {
   dataTable: Ticket[];
 }
+//компонент для отображения таблицы заявок
 export const TicketTable = ({ dataTable }: TicketTableProps) => {
   return (
     <Box width="100%" overflowX="auto" borderRadius={'8px 8px 0 0'}>
@@ -37,7 +38,7 @@ export const TicketTable = ({ dataTable }: TicketTableProps) => {
         <Table.Body>
           {!dataTable || dataTable.length === 0 ? (
             <Table.Row>
-              {/* colSpan=10 объединяет все ячейки в одну большую строку */}
+              {/* одна большая ячейка */}
               <Table.Cell colSpan={10} height="200px">
                 <Center height="100%">
                   <VStack gap={4}>
@@ -55,33 +56,43 @@ export const TicketTable = ({ dataTable }: TicketTableProps) => {
               </Table.Cell>
             </Table.Row>
           ) : (
+            //отображение заявок в таблице
             dataTable.map((ticket) => (
               <Table.Row key={ticket.id} _hover={{ bg: 'gray.50' }}>
                 <Table.Cell css={cellStyle}>{ticket.number}</Table.Cell>
+                {/* номер заявки */}
                 <Table.Cell css={cellStyle}>
                   <Badge bg="#f1f1f1" css={badgeStyle} ml={2}>
                     {ticket.pharmacy.id}
                   </Badge>{' '}
                   {ticket.pharmacy.address}
                 </Table.Cell>
+                {/* дата создания заявки */}
                 <Table.Cell css={cellStyle}>
                   {ticket.createdAt.split(' ')[0]}
                   <Span marginLeft={4} color={'#1c1c1c'} opacity={0.3}>
                     {ticket.createdAt.split(' ')[1]}{' '}
                   </Span>
                 </Table.Cell>
+                {/* приоритет заявки */}
                 <Table.Cell css={cellStyle}>
                   <PriorityCell priority={ticket.priority} />
                 </Table.Cell>
+                {/* тема заявки */}
                 <Table.Cell css={cellStyle}>{ticket.title}</Table.Cell>
+                {/* категория заявки */}
                 <Table.Cell css={cellStyle}>{ticket.category}</Table.Cell>
+                {/* специалист заявки */}
                 <Table.Cell css={cellStyle}>{ticket?.specialist ?? '—'}</Table.Cell>
+                {/* время реакции заявки */}
                 <Table.Cell css={cellStyle}>
                   <MetricCell metric={ticket.reaction} />
                 </Table.Cell>
+                {/* время решения заявки */}
                 <Table.Cell css={cellStyle}>
                   <MetricCell metric={ticket.decision} />
                 </Table.Cell>
+                {/* статус заявки */}
                 <Table.Cell css={cellStyle}>
                   <Badge
                     bg={STATUS_CONFIG[ticket.status]?.color}

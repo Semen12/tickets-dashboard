@@ -19,7 +19,7 @@ import { FILTER_OPTS } from '../../model/constants';
 
 export type FilterTab = TicketStatus | 'all' | 'my';
 
-//управляемый компонент фильтров
+
 interface TicketFiltersProps {
   searchQuery: string;
   onSearchChange: (value: string) => void;
@@ -28,6 +28,7 @@ interface TicketFiltersProps {
   onOpenCreateModal: (value: boolean) => void;
 }
 
+//управляемый компонент фильтров, используется принцип "единый источник правды, т.е. управляемый компонент"
 export const TicketFilters = ({
   activeTab,
   onTabChange,
@@ -163,7 +164,7 @@ export const TicketFilters = ({
           </Button>
         </Flex>
       </Box>
-      {/* === МОБИЛЬНЫЙ ПОДВАЛ === */}
+      {/* для  мобилы  */}
       <Box
         position="fixed"
         bottom="5"
@@ -177,9 +178,9 @@ export const TicketFilters = ({
         alignItems={'flex-end'}
       >
         <Flex gap={3} flexDirection={'column'}>
-          {/* ЛОГИКА: Или показываем поиск (если открыт), или кнопки */}
+          {/*  Или показываем поиск (если открыт), или кнопки */}
           {isMobileSearchOpen ? (
-            // === ВАРИАНТ 1: АКТИВНЫЙ ПОИСК ===
+            // АКТИВНЫЙ ПОИСК
             <Flex
               w="100%"
               gap={2}
@@ -209,10 +210,10 @@ export const TicketFilters = ({
               </IconButton>
             </Flex>
           ) : (
-            // === ВАРИАНТ 2: КНОПКИ (По умолчанию) ===
+            //  КНОПКИ (По умолчанию)
             <Flex gap={2} flexDirection={'column'} alignItems={'flex-end'}>
               <Button
-                flex={0} // Растягиваем кнопку
+                flex={0} 
                 variant="outline"
                 border={'3px solid #000'}
                 bg={'white'}
@@ -224,7 +225,7 @@ export const TicketFilters = ({
               </Button>
 
               <Button
-                flex={2} // Эта кнопка будет в 2 раза шире поиска
+                flex={2} 
                 colorScheme="blackAlpha"
                 bg="#1c1c1c"
                 color="white"

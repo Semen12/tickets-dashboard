@@ -5,19 +5,19 @@ import { TicketPriority } from "../../model/constants";
 
 
 
-
+//компонент для отображения приоритета заявки в таблице
 export const PriorityCell = ({ priority }: { priority:TicketPriority}) => {
-  if (!priority) return <Text color="gray.400">—</Text>;
+  if (!priority) return <Text color="gray.400">—</Text>; 
 
   let icon = null;
-  let color = 'gray.500';
+  const color = 'gray.500';
 
-  // Логика выбора иконки и цвета
+  // логика выбора иконки и цвета
   if (priority === TicketPriority.CRITICAL) {
-    icon = <PriorityCritical />; // Твоя зеленая галочка
+    icon = <PriorityCritical />; 
 
   } else if (priority === TicketPriority.HIGH) {
-    icon = <PriorityHigh />; // Твой красный знак
+    icon = <PriorityHigh />;
 
   }else if(priority === TicketPriority.MEDIUM) {
      icon = <PriorityMedium />;

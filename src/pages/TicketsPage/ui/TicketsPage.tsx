@@ -1,10 +1,12 @@
 import { useState } from 'react';
 
-import { CURRENT_USER_ID, groupTicketsByDate, type Ticket, TicketTable, useTicketsRepository } from '@/entities';
+import { CURRENT_USER_ID, groupTicketsByDate, TicketTable, useTicketsRepository } from '@/entities';
 import { CreateTicketModal, type FilterTab, TicketFilters } from '@/features';
 import { Box, useDisclosure, VStack, Text } from '@chakra-ui/react';
 import { TicketCard } from '@/entities/ticket/ui/TicketCard/TicketCard';
 
+
+//родитель для страницы заявок, связывает ленту заявок и фильтры 
 export const TicketsPage = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const [activeTab, setActiveTab] = useState<FilterTab>('all');
